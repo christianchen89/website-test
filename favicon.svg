@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#16130F"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#C2A15C" stroke-width="2"/>
+  <!-- assises de pierre stylisées -->
+  <line x1="4" y1="24" x2="60" y2="24" stroke="#C2A15C" stroke-width="1" opacity=".45"/>
+  <line x1="4" y1="44" x2="60" y2="44" stroke="#C2A15C" stroke-width="1" opacity=".45"/>
+  <line x1="32" y1="4" x2="32" y2="24" stroke="#C2A15C" stroke-width="1" opacity=".45"/>
+  <line x1="20" y1="24" x2="20" y2="44" stroke="#C2A15C" stroke-width="1" opacity=".45"/>
+  <line x1="44" y1="24" x2="44" y2="44" stroke="#C2A15C" stroke-width="1" opacity=".45"/>
+  <line x1="32" y1="44" x2="32" y2="60" stroke="#C2A15C" stroke-width="1" opacity=".45"/>
+  <text x="32" y="41" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#EDE6D8" text-anchor="middle" letter-spacing="1">DS</text>
+</svg>

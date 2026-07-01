@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devis gratuit — Maçonnerie, carrelage, cheminées | Dos Santos Joao (60)</title>
+<meta name="description" content="Demandez votre devis gratuit et détaillé : maçonnerie, carrelage, terrasses, cheminées dans le sud de l'Oise. Réponse rapide. Tél : 03 44 57 64 39.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Devis gratuit — Dos Santos Joao">
+<meta property="og:description" content="Demandez votre devis gratuit et détaillé pour vos travaux de maçonnerie dans l'Oise.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Établissements Dos Santos Joao">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-name">DOS SANTOS JOAO</span>
+      <span class="brand-sub">Maçonnerie · Barbery, Oise</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" onclick="basculerMenu(this)">MENU</button>
+    <ul class="nav-links" id="menu">
+      <li><a href="services.html">Services</a></li>
+      <li><a href="realisations.html">Réalisations</a></li>
+      <li><a href="a-propos.html">L'entreprise</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="devis.html" class="nav-cta">Devis gratuit</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <p class="eyebrow">Devis gratuit</p>
+    <h1>Décrivez votre projet.</h1>
+    <p class="page-lede">Remplissez ce formulaire : nous vous rappelons pour convenir d'une visite sur place, puis nous établissons un devis détaillé, gratuit et sans engagement. Vous pouvez aussi nous appeler directement au <a href="tel:+33344576439" style="color:var(--pierre);border-bottom:1px dashed var(--pierre)">03 44 57 64 39</a>.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner" style="max-width:860px">
+    <form class="form-grille" action="#" method="post" onsubmit="return envoiDevis(event)">
+      <div class="champ">
+        <label for="nom">Nom *</label>
+        <input type="text" id="nom" name="nom" required autocomplete="family-name">
+      </div>
+      <div class="champ">
+        <label for="prenom">Prénom *</label>
+        <input type="text" id="prenom" name="prenom" required autocomplete="given-name">
+      </div>
+      <div class="champ">
+        <label for="tel">Téléphone *</label>
+        <input type="tel" id="tel" name="tel" required autocomplete="tel">
+      </div>
+      <div class="champ">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+      </div>
+      <div class="champ">
+        <label for="commune">Commune du chantier *</label>
+        <input type="text" id="commune" name="commune" required placeholder="Ex. : Barbery, Senlis, Chantilly…">
+      </div>
+      <div class="champ">
+        <label for="type">Type de travaux *</label>
+        <select id="type" name="type" required>
+          <option value="">— Choisir —</option>
+          <option>Maçonnerie générale / gros œuvre</option>
+          <option>Extension / agrandissement</option>
+          <option>Carrelage</option>
+          <option>Revêtements sols &amp; murs</option>
+          <option>Cheminée — pose</option>
+          <option>Cheminée — ramonage</option>
+          <option>Terrasse / béton désactivé</option>
+          <option>Rénovation</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="champ">
+        <label for="surface">Surface approximative</label>
+        <input type="text" id="surface" name="surface" placeholder="Ex. : 50 m²">
+      </div>
+      <div class="champ">
+        <label for="delai">Échéance souhaitée</label>
+        <select id="delai" name="delai">
+          <option value="">— Indifférent —</option>
+          <option>Dès que possible</option>
+          <option>Dans les 3 mois</option>
+          <option>Dans les 6 mois</option>
+          <option>Je me renseigne</option>
+        </select>
+      </div>
+      <div class="champ large">
+        <label for="description">Description du projet *</label>
+        <textarea id="description" name="description" required placeholder="Décrivez les travaux envisagés, l'état actuel, vos contraintes…"></textarea>
+      </div>
+      <label class="rgpd">
+        <input type="checkbox" required>
+        <span>J'accepte que les informations saisies soient utilisées pour me recontacter dans le cadre de ma demande de devis. Elles ne sont ni cédées ni utilisées à d'autres fins. *</span>
+      </label>
+      <div class="form-envoi">
+        <button type="submit" class="btn btn-plein" style="border:none;cursor:pointer;font-family:var(--body)">Envoyer ma demande</button>
+      </div>
+    </form>
+    <p id="confirmation" style="display:none;margin-top:26px;padding:18px 22px;background:var(--blanc);border:1px solid var(--pierre-sombre);font-size:.95rem">
+      Merci, votre demande est enregistrée. Nous vous rappelons rapidement pour organiser la visite. Pour toute urgence : <a href="tel:+33344576439" style="border-bottom:1px dashed var(--mortier)">03 44 57 64 39</a>.
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grille">
+      <div>
+        <span class="brand-name" style="font-family:var(--display)">DOS SANTOS JOAO</span>
+        <p style="margin-top:14px;font-size:.88rem;font-weight:300">Maçonnerie générale et gros œuvre de bâtiment. Entreprise familiale installée à Barbery (Oise) depuis 2003.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="a-propos.html">L'entreprise</a></li>
+          <li><a href="devis.html">Devis gratuit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+33344576439">03 44 57 64 39</a></li>
+          <li>ZA La Logette<br>5 Impasse de la Logette<br>60810 Barbery</li>
+          <li><a href="https://www.facebook.com/profile.php?id=100089426393595" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lun – Jeu : 9h–12h / 14h–17h</li>
+          <li>Vendredi : 9h–12h / 14h–16h</li>
+          <li>Week-end : fermé</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Établissements Dos Santos Joao — SAS au capital de 44 000 €</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function basculerMenu(btn){
+  const menu=document.getElementById('menu');
+  const ouvert=menu.classList.toggle('ouvert');
+  btn.setAttribute('aria-expanded',ouvert);
+}
+function envoiDevis(e){
+  e.preventDefault();
+  /* Brancher ici l'envoi réel : Formspree, Netlify Forms, ou script serveur (mailto déconseillé). */
+  document.getElementById('confirmation').style.display='block';
+  e.target.reset();
+  document.getElementById('confirmation').scrollIntoView({behavior:'smooth',block:'center'});
+  return false;
+}
+</script>
+</body>
+</html>
